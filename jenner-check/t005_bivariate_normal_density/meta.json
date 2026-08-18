@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_bivariate_normal_density",
+  "source_file": "Assignment C Q8.sas",
+  "source_blob_sha": "b649cb316eca5eebf8978723474f4a230e141d2c",
+  "source_commit": "b49c2510bb9c0a0ed97b000497865fb0537b1785",
+  "notes": "Question 8 of Assignment C: a DATA step evaluates the bivariate normal density on a grid via nested DO loops, then PROC MEANS integrates a volume slab over the whole grid (8c) and over the x=2 cross-section (8e). Original's PROC G3D/PROC GPLOT calls (8a, 8d's plot) are display-only with no listing output and were dropped; the density formula and both PROC MEANS answers are unchanged logic. The original grid (x,y = -3 to 13 by 0.1, 25921 rows) was narrowed to x=1.2 to 2.8, y=3.4 to 5.0 by 0.2 (81 rows) so the full grid plus the x=2 cross-section 8(d)/8(e) select both survive the bundle's row cap -- otherwise the cap truncates the grid before x ever reaches 2 and 8(d)/8(e) come back empty. Same fix needed for the header-comment issue as t002 (embedded ';' in a '*...;' comment)."
+}

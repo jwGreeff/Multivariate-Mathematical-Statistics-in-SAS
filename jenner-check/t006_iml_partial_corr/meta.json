@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_iml_partial_corr",
+  "source_file": "Assignment D.sas",
+  "source_blob_sha": "b1495d19e198a38dd12d6dea676c4cc6783e7afe",
+  "source_commit": "b49c2510bb9c0a0ed97b000497865fb0537b1785",
+  "notes": "Question 10 of Assignment D: PROC IML computes a full correlation matrix, then partial covariance/correlation of two variables given the others, then a partial conditional expectation -- all from a fixed 5x5 covariance matrix literal. Entirely self-contained, no edits needed."
+}

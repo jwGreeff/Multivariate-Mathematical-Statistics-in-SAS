@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_iml_fathersons_partial",
+  "source_file": "Assignment E.sas",
+  "source_blob_sha": "d0e7775ee7c428d9912ace5e0cdcb31697a33bac",
+  "source_commit": "b49c2510bb9c0a0ed97b000497865fb0537b1785",
+  "notes": "Question 14 of Assignment E: PROC IML computes the sample covariance matrix of father/son-pair heights, then MLE correlation, partial covariance/correlation controlling for a third variable, a multiple-correlation coefficient, and a conditional expectation. Original imported FatherSons.txt from a hardcoded local path (D:\\Dropbox\\...); substituted with a 20-row inline sample from the repo's own Datasets in other formats/FatherSons.txt. IML logic unchanged."
+}
