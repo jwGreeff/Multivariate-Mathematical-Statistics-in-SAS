@@ -1,0 +1,65 @@
+                    The CORR Procedure
+                           2 Variables:    Q8   Q10
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Q8              20   3.05000   1.23438  61.00000   1.00000   4.00000
+Q10             20   2.80000   1.36111  56.00000   1.00000   5.00000
+     Covariance Matrix      
+
+                Q8       Q10
+--------  --------  --------
+Q8         1.52368  -0.77895
+Q10       -0.77895   1.85263
+
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+                  Q8       Q10
+--------  --------  --------
+Q8         1.00000  -0.46362
+              .       0.0395
+Q10       -0.46362   1.00000
+            0.0395      .
+                    The CORR Procedure
+                           2 Variables:    Q8   Q10
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Q8              20   3.05000   1.23438  61.00000   1.00000   4.00000
+Q10             20   2.80000   1.36111  56.00000   1.00000   5.00000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+                  Q8       Q10
+--------  --------  --------
+Q8         1.00000  -0.46362
+              .       0.0395
+Q10       -0.46362   1.00000
+            0.0395      .
+                                                  The MEANS Procedure
+
+ Variable           Mean        Std Dev
+ --------------------------------------
+ Q8            3.2500000      0.9574271
+ --------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable           Mean        Std Dev
+ --------------------------------------
+ Q8            2.3333333      1.5275252
+ --------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable           Mean        Std Dev
+ --------------------------------------
+ Q8            3.4285714      1.1338934
+ --------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable           Mean        Std Dev
+ --------------------------------------
+ Q8            2.8333333      1.4719601
+ --------------------------------------
+

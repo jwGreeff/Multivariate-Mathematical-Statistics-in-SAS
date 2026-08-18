@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_iml_covmat_eigen",
+  "source_file": "Assignment A.sas",
+  "source_blob_sha": "d2e5a1ffa631c154aa25e917587db0734f83a5ac",
+  "source_commit": "b49c2510bb9c0a0ed97b000497865fb0537b1785",
+  "notes": "Question 2 of Assignment A: covariance-matrix algebra (variance/covariance of linear combinations, eigen decomposition, determinant/trace) entirely in PROC IML with inline matrix literals; no external data, no edits needed beyond the comment style fix noted in t002."
+}

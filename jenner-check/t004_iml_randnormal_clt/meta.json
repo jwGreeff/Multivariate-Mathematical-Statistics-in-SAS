@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_iml_randnormal_clt",
+  "source_file": "Assignment B.sas",
+  "source_blob_sha": "f5f7662cadc6f1915a6f839be869bb7802cecdbb",
+  "source_commit": "b49c2510bb9c0a0ed97b000497865fb0537b1785",
+  "notes": "Question 5 of Assignment B: generates a 300x1000 standard-normal matrix with IML's normal() function and checks the empirical average/std-dev of column averages against the theoretical values (an averaging-of-averages / CLT demonstration). Entirely self-contained, no edits needed. Confirmed deterministic by POSTing twice and diffing the output byte-for-byte."
+}

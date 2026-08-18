@@ -1,0 +1,13 @@
+QUESTION 5
+
+Average of averages: 
+0.0024986
+ theoretical average: 0
+
+Standard deviation: 
+0.0582827
+theoretical value is: 
+0.057735
+since sample size is: 
+     300
+

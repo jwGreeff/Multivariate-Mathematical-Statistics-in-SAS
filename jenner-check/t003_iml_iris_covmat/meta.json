@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_iml_iris_covmat",
+  "source_file": "Assignment A.sas",
+  "source_blob_sha": "d2e5a1ffa631c154aa25e917587db0734f83a5ac",
+  "source_commit": "b49c2510bb9c0a0ed97b000497865fb0537b1785",
+  "notes": "Question 3 of Assignment A: PROC IML computes the sample mean vector and correlation matrix of the four Iris measurements from first principles (matrix formulas, not PROC MEANS/CORR). Original imported Iris.xls via PROC IMPORT into a dataset named 'setosa'; substituted with a 20-row inline sample from the repo's own Datasets in other formats/Iris.csv, kept under the same 'setosa' name the author used (their code applies no WHERE filter to it). IML logic unchanged."
+}

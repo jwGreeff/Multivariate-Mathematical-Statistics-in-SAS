@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_corr_means_cfcs",
+  "source_file": "Assignment A.sas",
+  "source_blob_sha": "d2e5a1ffa631c154aa25e917587db0734f83a5ac",
+  "source_commit": "b49c2510bb9c0a0ed97b000497865fb0537b1785",
+  "notes": "Question 1 of Assignment A: PROC CORR (with/without COV) and four grouped PROC MEANS calls on the CFCS survey data. Original read cfcs.sas7bdat from a local path ('data cfcs; set '...';'); substituted with a 20-row inline sample drawn directly from the repo's own Datasets in other formats/CFCS.csv, same column layout. PROC/analysis logic unchanged. Also fixed a self-inflicted issue in my own header comment (an old-style '*...;' comment containing an embedded ';' closed early and let trailing text parse as code) -- not a Jenner bug, my own authoring mistake."
+}

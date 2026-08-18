@@ -1,0 +1,14 @@
+                                                  The MEANS Procedure
+
+ Variable            Sum
+ -----------------------
+ vol               0.008
+ -----------------------
+
+                                                  The MEANS Procedure
+
+ Variable            Sum
+ -----------------------
+ area              0.009
+ -----------------------
+
